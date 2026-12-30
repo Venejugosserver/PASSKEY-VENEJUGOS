@@ -1,0 +1,20 @@
+{
+  "name": "nexus-venejugos",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {"enabled": false},
+  "assets": {
+    "directory": "./portal",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "ratelimits": [
+    {
+      "name": "PETICIONES",
+      "namespace_id": "7439852",
+      "simple": {"limit": 240, "period": 60}
+    }
+  ]
+}
